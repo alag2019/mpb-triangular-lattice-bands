@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "MPB bands of a triangular lattice of air holes"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Png"
+        given-names: "C. E."
+    title: "Wave Localizations in Merged Lattice"
+    journal: "Scientific Reports"
+    volume: 6
+    start: "31620"
+    year: 2016
+    doi: "10.1038/srep31620"
